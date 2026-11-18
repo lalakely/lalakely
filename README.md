@@ -1,245 +1,132 @@
-# 🚀 `CONNECTING TO MATRIX...` ⚡
-
 <div align="center">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=30&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&multiline=true&width=600&height=100&lines=Hello+World%2C+I'm+HERILALA+RAKOTO;%3E+Hacking+the+future+with+code...)
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0A1A33,100:1F3B70&height=170&text=Herilala%20RAKOTO&fontColor=E6EDF7&fontSize=46&fontAlignY=42&desc=Developer%20%C2%B7%20Entrepreneur%20%C2%B7%20CEO%20%26%20co-founder%20of%20MADA.H&descSize=16&descAlignY=68" alt="Herilala RAKOTO" width="100%"/>
+
+**I build digital platforms and bring AI into the way organizations work.**
+Based in Antananarivo, Madagascar 🇲🇬, with an international outlook.
+
+<a href="https://ceo.madahoff.com"><img src="https://img.shields.io/badge/Website-ceo.madahoff.com-0A1A33?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="https://linkedin.com/in/rakoto-herilala"><img src="https://img.shields.io/badge/LinkedIn-rakoto--herilala-0A1A33?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="mailto:rakotoherilala04@gmail.com"><img src="https://img.shields.io/badge/Email-rakotoherilala04-0A1A33?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<img src="https://komarev.com/ghpvc/?username=lalakely&label=Profile%20views&color=1F3B70&style=flat-square" alt="Profile views"/>
+
+</div>
+
 <br/>
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
-<img src="https://komarev.com/ghpvc/?username=lalakely&label=VISITORS&color=brightgreen&style=for-the-badge&logo=github" alt="Profile Views">
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30">
 
-  ```
-  ┌─[SYSTEM@HERILALA]─[~]
-  └──╼ whoami
-  >>> AI Enthusiast | Code Architect | Digital Nomad
-  ```
-  
-</div>
+## About me
 
----
+I'm a developer and entrepreneur who likes turning ideas into working products. As CEO and co-founder of **MADA.H**, I spend my days between code, product and people.
 
-## 🔥 `[SYSTEM STATUS: ONLINE]` 
+My focus is artificial intelligence, software architecture and the emerging technologies that will shape the next generation of digital services. I believe AI is a tool to be understood, not magic, and that good software comes from curiosity, method and constant learning.
 
-<div align="center">
-  
-  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="500">
-  
-</div>
+- **Building:** digital platforms and AI-powered services
+- **Interested in:** artificial intelligence, software architecture, future tech trends
+- **Mindset:** always learning, always building
 
-```bash
-#!/bin/bash
-# Initializing developer profile...
+<br/>
 
-class HackTheCode {
-    constructor() {
-        this.name = "Herilala RAKOTO";
-        this.title = "CEO co-founder of MADA.H";
-        this.location = "Madagascar 🇲🇬";
-        this.currentMission = "Building MADA.H Platform";
-        this.learning = ["Ogre Engine", "MERN Stack", "Neural Networks"];
-        this.expertise = ["React", "C/C++", "Python", "Node.js"];
-        this.passion = "Creating AI that changes the world";
-        this.status = "Always Learning, Always Building";
-    }
-    
-    getCurrentFocus() {
-        return "Transforming ideas into digital reality";
-    }
-}
+## What I'm building
 
-const dev = new HackTheCode();
-console.log(dev.getCurrentFocus());
-```
+| Project | Description | Stack |
+|:--|:--|:--|
+| **[MADA.H Platform](https://madahoff.com)** | Digital services company I co-founded. The platform is in active development. | React · Node.js · MongoDB · AI/ML |
+| **Viktoo** | Platform for creating online stores, co-founded in 2024. | — |
+| **Everest** | Public speaking training, from coaching to platform. I joined as a partner in 2026. | — |
 
----
+<br/>
 
-## ⚡ `[CURRENT OPERATIONS]`
+## Technologies & expertise
 
-<div align="center">
-  
-  ![Coding GIF](https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif)
-  
-</div>
+<table>
+  <tr>
+    <td width="200"><b>Programming languages</b></td>
+    <td><img src="https://skillicons.dev/icons?i=cpp,c,python,javascript,typescript,java,php" alt="C++, C, Python, JavaScript, TypeScript, Java, PHP"/></td>
+  </tr>
+  <tr>
+    <td><b>Frameworks & libraries</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,tailwind,qt" alt="React, Node.js, Express, Bootstrap, Tailwind, Qt"/></td>
+  </tr>
+  <tr>
+    <td><b>Databases</b></td>
+    <td><img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql" alt="MongoDB, MySQL, PostgreSQL"/></td>
+  </tr>
+  <tr>
+    <td><b>Tools & technologies</b></td>
+    <td><img src="https://skillicons.dev/icons?i=git,linux,arduino,matlab" alt="Git, Linux, Arduino, MATLAB"/></td>
+  </tr>
+  <tr>
+    <td><b>Design & web</b></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,html,css" alt="Figma, HTML, CSS"/></td>
+  </tr>
+</table>
 
-```yaml
-active_projects:
-  - name: "MADA.H Platform"
-    url: "https://madahoff.com"
-    status: "🔥 IN DEVELOPMENT"
-    tech_stack: ["React", "Node.js", "MongoDB", "AI/ML"]
-    
-learning_pipeline:
-  - "🎮 Ogre 3D Engine"
-  - "🌐 MERN Stack Mastery"
-  - "🧠 Advanced Neural Networks"
-  - "☁️ Cloud Architecture"
-  
-blog_topics:
-  - "🤖 Artificial Intelligence"
-  - "💻 Code Architecture"
-  - "🚀 Future Tech Trends"
-```
+<br/>
 
----
+## Currently exploring
 
-## 🛠️ `[TECH ARSENAL]`
+| Area | Why |
+|:--|:--|
+| **Ogre 3D Engine** | Real-time 3D rendering in C++ |
+| **MERN Stack** | Deeper end-to-end mastery of MongoDB, Express, React and Node.js |
+| **Neural Networks** | Advanced deep learning concepts |
+| **Cloud Architecture** | Designing scalable, reliable services |
+
+<br/>
+
+## GitHub overview
 
 <div align="center">
-  
-  ![Tech GIF](https://media.giphy.com/media/RbDKaczqWovIugyJmW/giphy.gif)
-  
-</div>
 
-### 🔥 **CORE LANGUAGES**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=cpp,c,python,javascript,typescript,java,php&theme=dark" />
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=lalakely&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0A1A33&title_color=6FA8FF&icon_color=6FA8FF&text_color=E6EDF7" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lalakely&layout=compact&hide_border=true&bg_color=0A1A33&title_color=6FA8FF&text_color=E6EDF7" alt="Most used languages"/>
 
-### ⚡ **FRAMEWORKS & LIBRARIES**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,bootstrap,tailwind,qt&theme=dark" />
-</p>
-
-### 🗄️ **DATABASES & CLOUD**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,git,linux,arduino&theme=dark" />
-</p>
-
-### 🎨 **DESIGN & TOOLS**
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,html,css,matlab&theme=dark" />
-</p>
-
----
-
-## 📊 `[HACKING STATISTICS]`
-
-<div align="center">
-  
-  <img src="https://media.giphy.com/media/3oKIPEqDGUULpEU0aQ/giphy.gif" width="300">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2000&pause=1000&color=00FF41&center=true&vCenter=true&width=435&lines=Analyzing+GitHub+Matrix...;Decoding+commit+patterns...;Generating+statistics...)
-  
-</div>
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lalakely&show_icons=true&theme=chartreuse-dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lalakely&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117"/>
-</div>
-
-<div align="center">
-  
-  ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=lalakely&theme=chartreuse-dark&hide_border=true&background=0D1117)
-  
-</div>
-
----
-
-## 🏆 `[ACHIEVEMENT UNLOCKED]`
-
-<div align="center">
-  
-  <img src="https://media.giphy.com/media/3oKIPjzfv0sI2p7fDW/giphy.gif" width="200">
-  
-  ![Trophy](https://github-profile-trophy.vercel.app/?username=lalakely&theme=matrix&no-frame=true&no-bg=true&margin-w=4&column=4)
-  
-</div>
-
----
-
-## 🌐 `[ESTABLISH CONNECTION]`
-
-<div align="center">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=435&lines=Initiating+social+protocols...;Ready+for+collaboration!)
-  
-  <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60"> <em><b>Let's connect and build the future together!</b></em> <img src="https://media.giphy.com/media/LnQjpWaON8nhr21vNW/giphy.gif" width="60">
-  
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=black)](https://linkedin.com/in/rakoto-herilala)
-  [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white&labelColor=black)](https://fb.com/herilala-rakoto)
-  [![Email](https://img.shields.io/badge/Email-00FF41?style=for-the-badge&logo=gmail&logoColor=black&labelColor=black)](mailto:rakotoherilala04@gmail.com)
-  
-</div>
-
----
-
-## 🐍 `[CONTRIBUTION MATRIX]`
-
-<div align="center">
-  
-  ![Snake animation](https://raw.githubusercontent.com/lalakely/lalakely/output/github-contribution-grid-snake-dark.svg)
-  
-</div>
-
----
-
-## 💬 `[PHILOSOPHY.TXT]`
-
-<div align="center">
-  
-  <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" width="300">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=4000&pause=2000&color=00FF41&center=true&vCenter=true&multiline=true&width=800&height=120&lines=%22Code+is+poetry%2C+bugs+are+just+typos%22;%22AI+is+not+magic%2C+it's+just+math+with+attitude%22;%22In+code+we+trust%2C+in+tests+we+verify%22)
-  
-</div>
-
----
+<img src="https://streak-stats.demolab.com/?user=lalakely&hide_border=true&background=0A1A33&ring=6FA8FF&fire=6FA8FF&currStreakLabel=6FA8FF&currStreakNum=E6EDF7&sideNums=E6EDF7&sideLabels=E6EDF7&dates=9FB3CF&stroke=1F3B70" alt="Contribution streak"/>
 
 <details>
-<summary>🔍 <b>EXPAND MATRIX</b> - Advanced Analytics</summary>
-
-<div align="center">
-  
-  <img src="https://media.giphy.com/media/3o7qE1YN7aBOFPRw8E/giphy.gif" width="400">
-  
-  ### 📈 **CODE ACTIVITY MATRIX**
-  ![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=lalakely&theme=high-contrast&hide_border=true&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF)
-  
-  ### ⚡ **SYSTEM METRICS**
-  ```bash
-  $ system_status --detailed
-  
-  ┌─────────────────────────────────────┐
-  │ DEVELOPER METRICS                   │
-  ├─────────────────────────────────────┤
-  │ Lines of Code Written: ∞            │
-  │ Coffee Consumed: 9999+ cups         │
-  │ Problems Solved: Daily              │
-  │ Bugs Created: 0 (officially)       │
-  │ Bugs Fixed: All of them             │
-  │ Learning Mode: Always ON            │
-  └─────────────────────────────────────┘
-  ```
-  
-  ### 🎵 **CURRENT CODING SOUNDTRACK**
-  ```javascript
-  const codingPlaylist = [
-    "Cyberpunk 2077 OST",
-    "Daft Punk - Tron Legacy",
-    "Deadmau5 - Electronic Vibes",
-    "Synthwave Mix",
-    "Lo-fi Hip Hop Radio"
-  ];
-  ```
-  
-</div>
-
+<summary><b>Activity graph</b></summary>
+<br/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=lalakely&hide_border=true&bg_color=0A1A33&color=E6EDF7&line=6FA8FF&point=FFFFFF&area=true&area_color=1F3B70" alt="Activity graph"/>
 </details>
 
----
+</div>
+
+<br/>
+
+## Achievements
+
+- Top 3, *Creative Young Entrepreneur* international competition (2026)
+- Erasmus+ scholarship, University of Thessaly, Greece (2024)
+- Top 10, E-lamps national competition (2021)
 
 <div align="center">
-  
-  <img src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="100">
-  
-  ![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=14&duration=5000&pause=3000&color=00FF41&center=true&vCenter=true&width=435&lines=Thanks+for+visiting+my+digital+space!;Ready+to+hack+the+future+together%3F;Let's+build+something+amazing!)
-  
-  ```
-  ┌─[SESSION_END]─[SUCCESS]
-  └──╼ exit
-  >>> Connection terminated. See you in the matrix! 🚀
-  ```
-  
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&fontSize=42&fontColor=fff&animation=twinkling"/>
-  
+<br/>
+<img src="https://github-profile-trophy.vercel.app/?username=lalakely&theme=nord&no-frame=true&no-bg=true&margin-w=6&column=-1" alt="GitHub trophies"/>
+</div>
+
+<br/>
+
+## Philosophy
+
+> *Code is poetry, bugs are just typos.*
+> *AI is not magic, it's math with attitude.*
+> *In code we trust, in tests we verify.*
+
+<sub>Usually coding to: Cyberpunk 2077 OST · Daft Punk, *Tron: Legacy* · Deadmau5 · synthwave · lo-fi.</sub>
+
+<br/>
+
+## Connect with me
+
+<div align="center">
+
+<a href="https://ceo.madahoff.com"><img src="https://img.shields.io/badge/Website-0A1A33?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
+<a href="https://linkedin.com/in/rakoto-herilala"><img src="https://img.shields.io/badge/LinkedIn-0A1A33?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://fb.com/herilala-rakoto"><img src="https://img.shields.io/badge/Facebook-0A1A33?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook"/></a>
+<a href="mailto:rakotoherilala04@gmail.com"><img src="https://img.shields.io/badge/Email-0A1A33?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+
+<br/><br/>
+
+**A project, an idea, a partnership? Let's build something useful together.**
+
 </div>
