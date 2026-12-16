@@ -1,0 +1,100 @@
+{
+  "username": "lalakely",
+  "name": "Herilala",
+  "roles": [
+    "CEO & Co-founder · MADA.H",
+    "CEO & Co-founder · Viktoo",
+    "CTO · Everest"
+  ],
+  "location": "Antananarivo, Madagascar",
+
+  "photo": {
+    "file": "avatar.png",
+    "crop": { "x": 145, "y": 85, "size": 200 },
+    "face": { "cx": 245, "cy": 180, "rx": 45, "ry": 62 }
+  },
+
+  "about": [
+    { "message": "Viktoo", "date": "2026" },
+    { "message": "AI", "date": "2025" },
+    { "message": "A better version of MADA.H hosting", "date": "2025" },
+    { "message": "2024", "date": "2024" }
+  ],
+
+  "stack": [
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "React Native", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "NestJS", "icon": "nestjs" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "PostgreSQL", "icon": "postgresql" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C", "icon": "c" },
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "Java", "icon": "line:cup" },
+    { "name": "Notion", "icon": "notion" },
+    { "name": "Trello", "icon": "trello" }
+  ],
+
+  "projects": [
+    {
+      "name": "Viktoo",
+      "url": "https://viktoo.io",
+      "description": "Platform for creating online stores. Co-founded in 2024.",
+      "language": "JavaScript",
+      "tags": ["e-commerce", "saas", "co-founder"]
+    },
+    {
+      "name": "MADA.H",
+      "url": "https://madahoff.com",
+      "description": "Digital services company and hosting platform, now with AI.",
+      "language": "JavaScript",
+      "tags": ["hosting", "ai", "react", "node"]
+    },
+    {
+      "name": "Everest Academy",
+      "url": "https://pro-everest.com",
+      "description": "Public speaking training, from coaching to platform.",
+      "language": "JavaScript",
+      "tags": ["edtech", "coaching", "cto"]
+    },
+    {
+      "name": "Personal site",
+      "url": "https://herilala.madahoff.com",
+      "description": "My personal site: who I am, what I build, how to reach me.",
+      "language": "JavaScript",
+      "tags": ["personal", "portfolio"]
+    }
+  ],
+
+  "links": [
+    { "label": "CEO page", "url": "https://ceo.madahoff.com", "icon": "line:user" },
+    { "label": "Personal", "url": "https://herilala.madahoff.com", "icon": "line:globe" },
+    { "label": "MADA.H", "url": "https://madahoff.com", "icon": "line:server" },
+    { "label": "Viktoo", "url": "https://viktoo.io", "icon": "line:bag" },
+    { "label": "Everest", "url": "https://pro-everest.com", "icon": "line:mic" }
+  ],
+
+  "ignoreLanguages": ["Makefile"],
+
+  "animation": { "loopSeconds": 12, "headerLoopSeconds": 14 },
+
+  "theme": {
+    "light": {
+      "bg": "#FBF3EC",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"]
+    },
+    "dark": {
+      "bg": "#140A0B",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "muted": "#A98F8B",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"]
+    }
+  }
+}
