@@ -450,6 +450,7 @@ text{font-family:JBM,ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-s
 <rect x="856" y="119" width="12" height="12" rx="2" fill="#F7C6BF" class="t p30_7"/>
 <rect x="856" y="134" width="12" height="12" rx="2" fill="#F7C6BF" class="t p30_7"/>
 <rect x="856" y="149" width="12" height="12" rx="2" fill="#F08A80" class="t p31_7"/>
+<rect x="856" y="164" width="12" height="12" rx="2" fill="#F1E2DD" class="t p31_7"/>
 <g class="o4_6"><text x="66" y="129" text-anchor="end" class="s" fill="#7A5E5A">Mon</text></g>
 <g class="o4_6"><text x="66" y="159" text-anchor="end" class="s" fill="#7A5E5A">Wed</text></g>
 <g class="o4_6"><text x="66" y="189" text-anchor="end" class="s" fill="#7A5E5A">Fri</text></g>
